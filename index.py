@@ -4,7 +4,7 @@ import os
 import time
 # chats=[]
 
-genai.configure(api_key="AIzaSyAFdyMI3cTJrQGCiKpbuHoaXsOl-RdVvxA")
+genai.configure(api_key="Your-Api-Key")
 model = genai.GenerativeModel('gemini-2.5-flash')
 st.header("First Chatbot")
 
